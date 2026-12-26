@@ -1,10 +1,8 @@
 ### Hi, I'm Jakub
 
-I build AI that reads medical scans.
+I am a Marie Skłodowska-Curie Doctoral Fellow in the [PAN Lab](https://fismed.uniroma2.it/) at the University of Rome Tor Vergata ([INTRABRAIN](https://www.intrabrain.eu/)). I build AI that combines MRI, PET and optical scans into maps of brain tumours.
 
-I am a Marie Skłodowska-Curie Doctoral Fellow at the University of Rome Tor Vergata, in the [INTRABRAIN](https://www.intrabrain.eu/) network. My project combines MRI, PET and optical scans into detailed maps of brain tumours.
-
-MSc in Artificial Intelligence and BSc in Biomedical Engineering, Wrocław University of Science and Technology.
+**Interests:** computer vision, [multimodal imaging](https://jacobchojnacki.github.io/medical-multi-modal-review/), physics-informed neural networks, geometric deep learning.
 
 **More:** [website and CV](https://jacobchojnacki.github.io) · [Google Scholar](https://scholar.google.com/citations?user=1VT4TpUAAAAJ) · [ORCID](https://orcid.org/0009-0000-2427-4039) · [LinkedIn](https://www.linkedin.com/in/jacob-chojnacki/)
 
