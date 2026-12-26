@@ -4,6 +4,8 @@ I build AI that reads medical scans.
 
 I am a Marie Skłodowska-Curie Doctoral Fellow at the University of Rome Tor Vergata, in the [INTRABRAIN](https://www.intrabrain.eu/) network. My project combines MRI, PET and optical scans into detailed maps of brain tumours.
 
+Latest project: [scantidy](https://github.com/JacobChojnacki/scantidy), a free app that finds problems in folders of medical scans.
+
 MSc in Artificial Intelligence and BSc in Biomedical Engineering, Wrocław University of Science and Technology.
 
 **More:** [website and CV](https://jacobchojnacki.github.io) · [Google Scholar](https://scholar.google.com/citations?user=1VT4TpUAAAAJ) · [ORCID](https://orcid.org/0009-0000-2427-4039) · [LinkedIn](https://www.linkedin.com/in/jacob-chojnacki/)
