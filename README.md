@@ -2,7 +2,7 @@
 
 I am a Marie Skłodowska-Curie Doctoral Fellow in the [PAN Lab](https://fismed.uniroma2.it/) at the University of Rome Tor Vergata ([INTRABRAIN](https://www.intrabrain.eu/)). I build AI that combines MRI, PET and optical scans into maps of brain tumours.
 
-**Interests:** computer vision, [multimodal imaging](https://jacobchojnacki.github.io/medical-multi-modal-review/), physics-informed neural networks, geometric deep learning.
+**Interests:** computer vision, multimodal imaging, physics-informed neural networks, geometric deep learning.
 
 **More:** [website and CV](https://jacobchojnacki.github.io) · [Google Scholar](https://scholar.google.com/citations?user=1VT4TpUAAAAJ) · [ORCID](https://orcid.org/0009-0000-2427-4039) · [LinkedIn](https://www.linkedin.com/in/jacob-chojnacki/)
 
